@@ -1,1 +1,6 @@
-{ "extends": "@tsconfig/vite-react/tsconfig.json" }
+{
+	"extends": "@tsconfig/vite-react/tsconfig.json",
+	"compilerOptions": {
+		"types": []
+	}
+}
