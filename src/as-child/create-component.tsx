@@ -6,8 +6,8 @@ type Options<E extends keyof React.JSX.IntrinsicElements> = {
 	props: React.ComponentPropsWithoutRef<E>
 	preChildren?: React.ReactElement
 	postChildren?: React.ReactElement
-	outer?: React.FC<React.PropsWithChildren>
-	inner?: React.FC<React.PropsWithChildren>
+	outer?: (props: React.PropsWithChildren) => React.ReactNode
+	inner?: (props: React.PropsWithChildren) => React.ReactNode
 }
 
 export type PropsWithAsChild<E extends keyof React.JSX.IntrinsicElements, P> = P &
@@ -39,7 +39,9 @@ export function createComponent<E extends keyof React.JSX.IntrinsicElements, P>(
 			const mainChildElements = (
 				<>
 					{preChildren}
-					{asChild && isValidElement(children) ? children.props.children : children}
+					{asChild && isValidElement<{ children?: React.ReactNode }>(children)
+						? children.props.children
+						: children}
 					{postChildren}
 				</>
 			)
