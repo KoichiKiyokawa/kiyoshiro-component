@@ -1,6 +1,6 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`create button component with decoration props(outer, inner, ...) > 'button as link' 1`] = `
+exports[`create button component with decoration props(outer, inner, ...) > button as link 1`] = `
 <DocumentFragment>
   <div
     class="outer"
@@ -40,7 +40,7 @@ exports[`create button component with decoration props(outer, inner, ...) > 'but
 </DocumentFragment>
 `;
 
-exports[`create button component with decoration props(outer, inner, ...) > 'primary button' 1`] = `
+exports[`create button component with decoration props(outer, inner, ...) > primary button 1`] = `
 <DocumentFragment>
   <div
     class="outer"
@@ -80,7 +80,7 @@ exports[`create button component with decoration props(outer, inner, ...) > 'pri
 </DocumentFragment>
 `;
 
-exports[`create normal button component > 'button as disabled link' 1`] = `
+exports[`create normal button component > button as disabled link 1`] = `
 <DocumentFragment>
   <div
     aria-disabled="true"
@@ -92,7 +92,7 @@ exports[`create normal button component > 'button as disabled link' 1`] = `
 </DocumentFragment>
 `;
 
-exports[`create normal button component > 'button as link' 1`] = `
+exports[`create normal button component > button as link 1`] = `
 <DocumentFragment>
   <a
     class="button"
@@ -104,7 +104,7 @@ exports[`create normal button component > 'button as link' 1`] = `
 </DocumentFragment>
 `;
 
-exports[`create normal button component > 'disabled button' 1`] = `
+exports[`create normal button component > disabled button 1`] = `
 <DocumentFragment>
   <button
     aria-disabled="true"
@@ -118,7 +118,7 @@ exports[`create normal button component > 'disabled button' 1`] = `
 </DocumentFragment>
 `;
 
-exports[`create normal button component > 'primary button' 1`] = `
+exports[`create normal button component > primary button 1`] = `
 <DocumentFragment>
   <button
     class="button"
@@ -130,7 +130,7 @@ exports[`create normal button component > 'primary button' 1`] = `
 </DocumentFragment>
 `;
 
-exports[`create normal button component > 'secondary button' 1`] = `
+exports[`create normal button component > secondary button 1`] = `
 <DocumentFragment>
   <button
     class="button"

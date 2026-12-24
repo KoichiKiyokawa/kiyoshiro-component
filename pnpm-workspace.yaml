@@ -1,7 +1,2 @@
 allowBuilds:
-  "@biomejs/biome": true
   "@swc/core": true
-  esbuild: true
-
-overrides:
-  vite: ^5.0.0
