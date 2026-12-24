@@ -1,4 +1,5 @@
-import React, { cloneElement, forwardRef, isValidElement } from "react"
+import type React from "react"
+import { cloneElement, forwardRef, isValidElement } from "react"
 
 type Options<E extends keyof React.JSX.IntrinsicElements> = {
 	baseElement: React.ReactElement
@@ -32,7 +33,7 @@ export function createComponent<E extends keyof React.JSX.IntrinsicElements, P>(
 			ref: React.ComponentPropsWithRef<E>["ref"],
 		) => {
 			const { baseElement, props, outer, inner, preChildren, postChildren } =
-				// @ts-ignore
+				// @ts-expect-error
 				builder(restProps, { asChild, children, ref })
 
 			const mainChildElements = (
